@@ -1,6 +1,6 @@
 ## 🦷 AAUP Dental Application
 
-A mobile application developed as a graduation project at the **Arab American University (AAUP)** that bridges the gap between **patients seeking free dental care** and **dental students** who need real clinical cases for their practical training.
+An application developed as a graduation project at the **Arab American University (AAUP)** that bridges the gap between **patients seeking free dental care** and **dental students** who need real clinical cases for their practical training.
 
 ### 🌟 Overview
 
